@@ -85,3 +85,15 @@ Here is a summary of all transactions involved for Alice => Tumbler:
 On the other hand, Tumbler => Bob channel is easier as it does not involved the exchange of a secret through a payment:
 
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/TumblerBob.png)
+
+## Integration to Bitcoin Core
+
+NTumbleBit server and client uses Bitcoin Core wallet feature for both: Monitoring escrow, and offer transactions (watch-only), and as a wallet.
+The client will drain the coins from the wallet, one cycle at a time to a Extended Public Key that you can get through your favorite mobile wallet.
+You can follow and debug what is happening with labels to receive addresses.
+
+![](https://aois.blob.core.windows.net/public/NTumbleBit/BitcoinD.png)
+
+## Risks
+
+TODO: Explain why it is dangerous to disconnect on the middle of a tumbler cycle, and how segwit would solve the issue.
