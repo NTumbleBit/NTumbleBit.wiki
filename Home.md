@@ -55,7 +55,8 @@ In order to prevent the Tumbler to guess which Alice maps to which Bob by timing
 Making a payment through the tumbler will thus take a fixed number of blocks, we call that a *cycle*. Each synchronized actions during a cycle are called *phases*.
 
 A cycle is divided into several phases:
-[Phases]
+
+![](https://aois.blob.core.windows.net/public/NTumbleBit/Phases.png)
 
 1. *At registration phase*, Bob registers for the cycle and get an unsigned voucher, which, later signed will serve him later as a proof of escrow,
 2. *At client channel establishment phase*, Alice creates an time locked escrow with the tumbler of amount Denomination + TumblingFee, blind the voucher received in the Registration phase, and ask to Tumbler to sign the voucher.
@@ -68,7 +69,7 @@ This voucher protocol makes sure that a user has to escrow bitcoins first in ord
 
 Several of such phases are overlapped and running concurrently.
 
-[OverlappedPhases]
+![](https://aois.blob.core.windows.net/public/NTumbleBit/OverlappedPhases.png)
 
 Let's dive in the Payment phase: at one point, Alice is convinced that if she knows the preimage of some hash, then she will be able to solve a puzzle that Bob can use to unlock his coins. She can thus create a transaction, signed by her, spending the coins in her escrow to an output which can be spend in exchange of the pre-image. We call this transaction the "offer transaction".
 The Tumbler, knowing the pre-image Alice wants, can create a "fullfill transaction" which reveal the preimages in the scriptSig, and sends to an output of his choice.
