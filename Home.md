@@ -67,7 +67,7 @@ This voucher protocol makes sure that a user has to escrow bitcoins first in ord
 4. *At payment phase*, Alice sends money to the tumbler through the puzzle solver protocol. Simultaneously, the tumbler cashout by claiming the escrowed coin of Alice. (This transaction is called "Tumbler Cashout")
 5. *At the client cashout phase*, Bob, armed with the solved puzzle can cashout the coins escrowed by the tumbler with the "Client cashout" transaction.
 
-Several of such phases are overlapped and running concurrently.
+Several of such cycle are overlapped and running concurrently.
 
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/OverlappedPhases.png)
 
@@ -78,3 +78,10 @@ This is a sort of [Zero Knowledge Contingent Payment](https://bitcoincore.org/en
 
 You can see such fullfillment transaction [here](http://n.bitcoin.ninja/checktx?txid=3887c2c3b57a14edb9d2164de5ac46b59b72e040a3a721460642aec3b0b3b105).
 
+Here is a summary of all transactions involved for Alice => Tumbler:
+
+![](https://aois.blob.core.windows.net/public/NTumbleBit/AliceTumbler.png)
+
+On the other hand, Tumbler => Bob channel is easier as it does not involved the exchange of a secret through a payment:
+
+![](https://aois.blob.core.windows.net/public/NTumbleBit/BobTumbler.png)
