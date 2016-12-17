@@ -38,8 +38,8 @@ SUMMARY: Total: 1 targets, Passed: 1, Failed: 0.
 ```
 If a few tests fails, (they should not, though) don't get stucked, just continue on.
 
-##4. Test
-### Run the server
+#4. Test
+## Run the server
 ```
 cd NTumbleBit.TumblerServer
 dotnet run -testnet
@@ -50,21 +50,12 @@ rpc.url=http://localhost:18332/
 rpc.user=user
 rpc.password=password
 ```
-### Run the client
+## Run the client
 ```
 cd NTumbleBit.TumblerServer
-dotnet run -testnet
+dotnet run -testnet [-onlymonitor]
 ```
 The client will connect to your bitcoind instance and send funds in it through the tumbler into a Extended Public Key of your choice. (All major wallet allows you to get the extended public key they are using.)
-
-For the client:
-```
-git clone https://github.com/NTumbleBit/NTumbleBit/
-cd NTumbleBit
-dotnet restore
-cd NTumbleBit.CLI
-dotnet run [-testnet] [-onlymonitor]
-```
 
 Then follow the instructions (it will requires you to maybe edit a configuration file)
 
