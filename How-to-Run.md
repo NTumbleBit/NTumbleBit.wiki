@@ -19,9 +19,7 @@ prune=2000
 Finally run it.  
 
 # 2. .NET Core
-NTumbleBit is built upon .NET Core.  
-Get .NET Core from [here](https://www.microsoft.com/net/core).
-And the current version from [here](https://www.microsoft.com/net/download/core#/current).  
+NTumbleBit is built upon .NET Core. Go ahead and [get it](https://www.microsoft.com/net/core).
 
 # 3. Build
 
