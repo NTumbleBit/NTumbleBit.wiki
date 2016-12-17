@@ -1,4 +1,4 @@
-## Bitcoin Core
+# 1. Bitcoin Core
 NTumbleBit depends only on Bitcoin Core, it works in pruned mode, too. I will show you how to run it on the testnet and how to configure it.
 
 First [download Bitcoin Core](https://bitcoin.org/en/download). Then create/edit your bitcoin.conf:
@@ -13,10 +13,17 @@ server=1
 rpcuser=user
 rpcpassword=password
 
-# Pruning can reduce the disk usage from currently around 120GB (or 8GB testnet) to around 2 GB.
+# Optional: pruning can reduce the disk usage from currently around 120GB (or 8GB testnet) to around 2 GB.
 prune=2000
 ```
 Finally run it.  
+
+# 2. .NET Core
+NTumbleBit is built upon .NET Core.  
+Get .NET Core from [here](https://www.microsoft.com/net/core).
+And the current version from [here](https://www.microsoft.com/net/download/core#/current).  
+
+# 3. Build
 
 For the server:
 ```
