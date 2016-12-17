@@ -1,5 +1,22 @@
-Check the [README page](https://github.com/NTumbleBit/NTumbleBit/blob/master/README.md).
-NTumbleBit depends only on Bitcoin Core, and work in pruned mode.
+## Bitcoin Core
+NTumbleBit depends only on Bitcoin Core, it works in pruned mode, too. I will show you how to run it on the testnet and how to configure it.
+
+First [download Bitcoin Core](https://bitcoin.org/en/download). Then create/edit your bitcoin.conf:
+```
+# Run on the test network instead of the real bitcoin network.
+testnet=1
+
+# server=1 tells Bitcoin-Qt and bitcoind to accept JSON-RPC commands
+server=1
+
+# You must set rpcuser and rpcpassword to secure the JSON-RPC api
+rpcuser=user
+rpcpassword=password
+
+# Pruning can reduce the disk usage from currently around 120GB (or 8GB testnet) to around 2 GB.
+prune=2000
+```
+Finally run it.  
 
 For the server:
 ```
