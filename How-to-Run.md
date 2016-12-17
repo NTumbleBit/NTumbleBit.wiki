@@ -17,7 +17,7 @@ For the client:
 git clone https://github.com/NTumbleBit/NTumbleBit/
 cd NTumbleBit
 dotnet restore
-cd NTumbleBit.Server
+cd NTumbleBit.CLI
 dotnet run [-testnet] [-onlymonitor]
 ```
 
