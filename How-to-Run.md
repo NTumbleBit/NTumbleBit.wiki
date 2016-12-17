@@ -3,7 +3,7 @@ NTumbleBit depends only on Bitcoin Core, and work in pruned mode.
 
 For the server:
 ```
-git clone https://github.com/NTumbleBit
+git clone https://github.com/NTumbleBit/NTumbleBit/
 cd NTumbleBit
 dotnet restore
 cd NTumbleBit.Server
@@ -14,7 +14,7 @@ The client will connect to your bitcoind instance and send funds in it through t
 
 For the client:
 ```
-git clone https://github.com/NTumbleBit
+git clone https://github.com/NTumbleBit/NTumbleBit/
 cd NTumbleBit
 dotnet restore
 cd NTumbleBit.Server
