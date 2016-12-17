@@ -6,7 +6,7 @@ For the server:
 git clone https://github.com/NTumbleBit/NTumbleBit/
 cd NTumbleBit
 dotnet restore
-cd NTumbleBit.Server
+cd NTumbleBit.TumblerServer
 dotnet run [-testnet]
 ```
 
