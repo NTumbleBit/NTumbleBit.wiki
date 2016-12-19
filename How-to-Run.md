@@ -52,7 +52,7 @@ rpc.password=password
 ```
 ## Run the client
 ```
-cd NTumbleBit.TumblerServer
+cd NTumbleBit.CLI
 dotnet run -testnet [-onlymonitor]
 ```
 The client will connect to your bitcoind instance and send funds in it through the tumbler into a Extended Public Key of your choice. (All major wallet allows you to get the extended public key they are using.)
