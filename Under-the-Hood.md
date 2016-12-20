@@ -38,7 +38,7 @@ You can see such fullfillment transaction [here](http://n.bitcoin.ninja/checktx?
 
 Here is a summary of all transactions involved for Alice => Tumbler:
 
-![](https://aois.blob.core.windows.net/public/NTumbleBit/AliceTumbler2.png)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/AliceTumbler3.png)
 
 On the other hand, Tumbler => Bob channel is easier as it does not involved the exchange of a secret through a payment:
 
