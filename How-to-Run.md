@@ -21,12 +21,15 @@ Finally run it.
 # 2. .NET Core
 NTumbleBit is built upon .NET Core. Go ahead and [get it](https://www.microsoft.com/net/core).
 
-# 3. Clone & Build & UnitTest
-
+# 3. Clone & Restore
 ```
 git clone https://github.com/NTumbleBit/NTumbleBit/
 cd NTumbleBit/
 dotnet restore
+```
+## Optional: UnitTest
+
+```
 cd NTumbleBit.Tests/
 dotnet test
 ```
@@ -36,21 +39,21 @@ Your results should be something like this:
    NTumbleBit.Tests  Total: 12, Errors: 0, Failed: 0, Skipped: 0, Time: 15.637s
 SUMMARY: Total: 1 targets, Passed: 1, Failed: 0.
 ```
-If a few tests fails, (they should not, though) don't get stucked, just continue on.
+If a few fails, (they should not, though) don't get stucked, just continue on.
 
-#4. Test
-## Run the server
+#4. Run
+## The Server
 ```
 cd NTumbleBit.TumblerServer
 dotnet run -testnet
 ```
-It will promt you the location of the `server.config` file edit it:
+It will promt you the location of the `server.config` file, edit it:
 ```
 rpc.url=http://localhost:18332/
 rpc.user=user
 rpc.password=password
 ```
-## Run the client
+## The Client
 ```
 cd NTumbleBit.CLI
 dotnet run -testnet [-onlymonitor]
