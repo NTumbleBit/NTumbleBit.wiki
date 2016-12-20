@@ -108,6 +108,7 @@ Copypaste the extpubkey to NTumbleBit's `client.config`:
 And for the path specify simply `3`, what is the path of the non hardened keys in HiddenWallet, what NTumbleBit's CLI requires:  
 `outputwallet.keypath=3`  
 Miscellaneous:  
+`dotnet run receive`  
 `dotnet run show-balances`  
 `dotnet run send btc=0.1 address=mmSpEv8onq4oPMd5fb7Z6wLf49a4Ss7UPL`  
 `dotnet run send btc=all address=mmSpEv8onq4oPMd5fb7Z6wLf49a4Ss7UPL`  
