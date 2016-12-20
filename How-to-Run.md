@@ -1,5 +1,5 @@
 # 1. Bitcoin Core
-NTumbleBit depends only on Bitcoin Core, it works in pruned mode, too. I will show you how to run it on the testnet and how to configure it.
+NTumbleBit depends on Bitcoin Core, it works in pruned mode, too. I will show you how to run and configure it on the testnet.
 
 First [download Bitcoin Core](https://bitcoin.org/en/download). Then create/edit your bitcoin.conf:
 ```
@@ -53,13 +53,23 @@ rpc.url=http://localhost:18332/
 rpc.user=user
 rpc.password=password
 ```
+Then run the server again:
+```
+dotnet run -testnet
+```
 ## The Client
 ```
 cd NTumbleBit.CLI
-dotnet run -testnet [-onlymonitor]
+dotnet run -testnet
 ```
-The client will connect to your bitcoind instance and send funds in it through the tumbler into a Extended Public Key of your choice. (All major wallet allows you to get the extended public key they are using.)
+It will promt you the location of the `client.config` file, edit it:
+Then run the server again:
+```
+dotnet run -testnet
+```
+The client connects to your running bitcoin core and send funds from it (through the TumblerServer) into your output wallet, that you defined in the `client.config` file.
 
-Then follow the instructions (it will requires you to maybe edit a configuration file)
-
-**Warning!** Be careful to NOT loose connection during the process, you may loose money. You can see if money is still being tumbled by checking BitcoinD watch only addresses. If the process is over, there should be no money in watch only addresses. You can decide to stop tumbling further funds while still processing what is currently tumbled by running with the -onlymonitor option.
+**Warning!**  
+Do NOT lose connection during the process, you may lose money. You can see if money is still being tumbled by checking bitcoin core's watch only addresses.  
+If the process is over, there should be no money on watch only addresses.  
+By pressing `Enter` you can stop the NTumbleBit.CLI process and running it again with `dotnet run -testnet -onlymonitor` command it will tell the CLI not to start Tumbling more coins, but finish those what are in process.
