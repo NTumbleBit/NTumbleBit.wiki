@@ -1,2 +1,2 @@
-TODO: Explain why it is dangerous to disconnect on the middle of a tumbler cycle, and how segwit would solve the issue.
+TODO: Explain why it is dangerous to disconnect on the middle of a tumbler cycle, and how segwit would solve the issue.  
 TODO: Maybe in the future having a benevolent tumbler who gives out money in exchange of old solved puzzle ?
