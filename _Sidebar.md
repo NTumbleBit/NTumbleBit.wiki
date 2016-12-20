@@ -6,6 +6,5 @@
 * Payment Hub Mode
   * How to Run
   * Under the Hood
-* [Contribute](Contribute)
 * [Risks](Risks)
 
