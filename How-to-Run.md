@@ -73,6 +73,11 @@ outputwallet.extpubkey=
 outputwallet.keypath=
 ```
 The `outputwallet.extpubkey` and `outputwallet.keypath` defines the wallet where you will mix out your bitcoins from your bitcoin core. Probably every major Bitcoin wallet provides a way to acquire their extpubkey and keypath.  
+
+Note that you can't use bitcoin core as the extpubkey is hashed.
+
+You may use [Copay](https://copay.io/) for both testnet and main net.
+
 Alternatively do it with [HiddenWallet](https://github.com/nopara73/HiddenWallet):
 #### HiddenWallet
 
