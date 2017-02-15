@@ -19,7 +19,7 @@ Example :
 dotnet run -port=5005
 ```
 
-**-listen **
+**-listen**
 the address on which the server will listen
 Default : 0.0.0.0
 Example : 
