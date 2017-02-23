@@ -76,9 +76,7 @@ The `outputwallet.extpubkey` and `outputwallet.keypath` defines the wallet where
 
 Note that you can't use bitcoin core as the extpubkey is hashed.
 
-You may use [Copay](https://copay.io/) for both testnet and main net.
-
-Alternatively do it with [HiddenWallet](https://github.com/nopara73/HiddenWallet):
+You may use [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey:
 #### HiddenWallet
 
 ```
