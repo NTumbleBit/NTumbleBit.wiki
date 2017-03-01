@@ -49,7 +49,7 @@ dotnet run -testnet
 cd NTumbleBit.CLI
 dotnet run -testnet
 ```
-It will promt you the location of the `client.config` file, edit it:  
+It will prompt you the location of the `client.config` file, edit it:  
 ```
 tumbler.server=http://localhost:5000
 outputwallet.extpubkey=
@@ -59,7 +59,8 @@ The `outputwallet.extpubkey` and `outputwallet.keypath` defines the wallet where
 
 Note that you can't use bitcoin core as the extpubkey is hashed.
 
-You may use [[Copay|#Copay]] or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey:
+You may use Copay or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey:
+You can also configure another bitcoin core wallet as output:
 #### Copay
 Create a new Testnet Wallet:
 Click on the top left button to open the menu, and click on `Add new wallet`.
@@ -137,6 +138,17 @@ Miscellaneous:
 `dotnet run show-balances`  
 `dotnet run send btc=0.1 address=mmSpEv8onq4oPMd5fb7Z6wLf49a4Ss7UPL`  
 `dotnet run send btc=all address=mmSpEv8onq4oPMd5fb7Z6wLf49a4Ss7UPL`  
+
+#### Bitcoin Core
+
+You need to configure the outwallet rpc:
+```
+outputwallet.rpc.url=...
+# Then one method of authentication, either user/password or cookiefile:
+outputwallet.rpc.user=...
+outputwallet.rpc.password=...
+outputwallet.rpc.cookiefile=...
+```
 
 ### Run The Client
 Then run the client again:
