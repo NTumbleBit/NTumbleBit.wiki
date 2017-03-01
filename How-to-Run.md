@@ -63,7 +63,7 @@ You may use Copay or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to
 #### Copay
 Create a new Testnet Wallet:
 Click on the top left button to open the menu, and click on `Add new wallet`.
-![](https://aois.blob.core.windows.net/public/NTumbleBit/1.png)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/1.PNG)
 Click on `Create new Wallet`.
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/2.png)
 Click on `Advanced options`, activate `Testnet`.
