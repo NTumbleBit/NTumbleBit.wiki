@@ -9,10 +9,6 @@ testnet=1
 # server=1 tells Bitcoin-Qt and bitcoind to accept JSON-RPC commands
 server=1
 
-# You must set rpcuser and rpcpassword to secure the JSON-RPC api
-rpcuser=user
-rpcpassword=password
-
 # Optional: pruning can reduce the disk usage from currently around 120GB (or 8GB testnet) to around 2 GB.
 prune=2000
 ```
@@ -47,16 +43,6 @@ If a few fails, (they should not, though) don't get stucked, just continue on.
 cd NTumbleBit.TumblerServer
 dotnet run -testnet
 ```
-It will promt you the location of the `server.config` file, edit it:
-```
-rpc.url=http://localhost:18332/
-rpc.user=user
-rpc.password=password
-```
-Then run the server again:
-```
-dotnet run -testnet
-```
 ## The Client
 ### Configure The Client
 ```
@@ -65,9 +51,6 @@ dotnet run -testnet
 ```
 It will promt you the location of the `client.config` file, edit it:  
 ```
-rpc.url=http://localhost:18332/
-rpc.user=user
-rpc.password=password
 tumbler.server=http://localhost:5000
 outputwallet.extpubkey=
 outputwallet.keypath=
