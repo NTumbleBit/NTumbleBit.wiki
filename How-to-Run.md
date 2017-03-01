@@ -59,7 +59,7 @@ The `outputwallet.extpubkey` and `outputwallet.keypath` defines the wallet where
 
 Note that you can't use bitcoin core as the extpubkey is hashed.
 
-You may use Copay or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey:
+You may use [[Copay][### Copay]] or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey:
 #### Copay
 Create a new Testnet Wallet:
 Click on the top left button to open the menu, and click on `Add new wallet`.
