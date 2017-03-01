@@ -59,8 +59,7 @@ The `outputwallet.extpubkey` and `outputwallet.keypath` defines the wallet where
 
 Note that you can't use bitcoin core as the extpubkey is hashed.
 
-You may use Copay or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey:
-You can also configure another bitcoin core wallet as output:
+You can use Copay or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey, or use another Bitcoin Core RPC interface:
 #### Copay
 Create a new Testnet Wallet:
 Click on the top left button to open the menu, and click on `Add new wallet`.
@@ -140,8 +139,7 @@ Miscellaneous:
 `dotnet run send btc=all address=mmSpEv8onq4oPMd5fb7Z6wLf49a4Ss7UPL`  
 
 #### Bitcoin Core
-
-You need to configure the outwallet rpc:
+If you want to use another bitcoin core as output wallet, you need to configure rpc settings:
 ```
 outputwallet.rpc.url=...
 # Then one method of authentication, either user/password or cookiefile:
