@@ -63,20 +63,20 @@ You may use Copay or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to
 #### Copay
 Create a new Testnet Wallet:
 Click on the top left button to open the menu, and click on `Add new wallet`.
-![](https://aois.blob.core.windows.net/public/NTumbleBit/1.PNG)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/.PNG)
 Click on `Create new Wallet`.
-![](https://aois.blob.core.windows.net/public/NTumbleBit/2.PNG)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/.PNG)
 Click on `Advanced options`, activate `Testnet`.
-![](https://aois.blob.core.windows.net/public/NTumbleBit/3.PNG)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/.PNG)
 You have now your new wallet on testnet which should be empty (contrary to the following screen).
 Select the top right settings:
-![](https://aois.blob.core.windows.net/public/NTumbleBit/4.PNG)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/.PNG)
 Click on `Advanced`:
-![](https://aois.blob.core.windows.net/public/NTumbleBit/5.PNG)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/.PNG)
 Click on `Wallet information`:
-![](https://aois.blob.core.windows.net/public/NTumbleBit/6.PNG)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/.PNG)
 Now you can copy the extpubkey by clicking on it.
-![](https://aois.blob.core.windows.net/public/NTumbleBit/7.PNG)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/.PNG)
 
 Use it in your `Client.config` file.
 ```
