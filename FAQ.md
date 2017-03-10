@@ -1,6 +1,6 @@
 ### I have an error when running dotnet restore:`warning : Unable to find a project to restore!` what should I do ?
 
-Microsoft made breaking changes for .NET Core SDK. If you followed instruction on microsoft website about how to install .NET Core, you probably downloaded a newer version. In order to download the SDK NTumbleBit support, follow the instructions:
+Microsoft made breaking changes for .NET Core SDK. If you followed instructions on microsoft website about how to install .NET Core, you probably downloaded a newer version. In order to download the SDK NTumbleBit support, follow the instructions:
 
 On Linux or Mac, if you get the error `warning : Unable to find a project to restore!` please run:
 ```
