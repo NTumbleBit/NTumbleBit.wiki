@@ -8,4 +8,5 @@
   * How to Run
   * Under the Hood
 * [Risks](Risks)
+* [FAQ](FAQ)
 
