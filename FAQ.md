@@ -4,7 +4,7 @@ Microsoft made breaking changes for .NET Core SDK. If you followed instructions 
 
 On Linux, if you get the error `warning : Unable to find a project to restore!` please run:
 ```
-apt-get install dotnet-dev-1.0.0-preview2.1-003177
+sudo apt-get install dotnet-dev-1.0.0-preview2.1-003177
 ```
 
 For other systems please install the necessary [SDK Binaries](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1-preview2.1-download.md).
