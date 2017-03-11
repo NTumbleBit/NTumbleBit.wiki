@@ -2,7 +2,7 @@
 
 Microsoft made breaking changes for .NET Core SDK. If you followed instructions on microsoft website about how to install .NET Core, you probably downloaded a newer version. In order to download the SDK NTumbleBit support, follow the instructions:
 
-On Linux or Mac, if you get the error `warning : Unable to find a project to restore!` please run:
+On Linux, if you get the error `warning : Unable to find a project to restore!` please run:
 ```
 apt-get install dotnet-dev-1.0.0-preview2.1-003177
 ```
