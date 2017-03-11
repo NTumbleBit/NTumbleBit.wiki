@@ -14,7 +14,7 @@ For other systems please install the necessary [SDK Binaries](https://github.com
 NTumbleBit is using version 1.1.1 of .NET Core,
 On Linux or Mac, if you get the error `The specified framework 'Microsoft.NETCore.App', version '1.1.1` please run:
 ```
-apt-get install sudo apt-get install dotnet-dev-1.0.1
+sudo apt-get install dotnet-dev-1.0.1
 ```
 Note: 1.0.1 install runtime 1.1.1. Yes this is fucked up.
 
