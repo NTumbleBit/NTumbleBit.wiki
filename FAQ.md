@@ -12,10 +12,10 @@ For other systems please install the necessary [SDK Binaries](https://github.com
 ### `dotnet run` fails with `The specified framework 'Microsoft.NETCore.App', version '1.1.1' was not found`
 
 NTumbleBit is using version 1.1.1 of .NET Core,
-On Linux or Mac, if you get the error `The specified framework 'Microsoft.NETCore.App', version '1.1.1` please run:
+On Linux, if you get the error `The specified framework 'Microsoft.NETCore.App', version '1.1.1` please run:
 ```
 sudo apt-get install dotnet-dev-1.0.1
 ```
-Note: 1.0.1 install runtime 1.1.1. Yes this is fucked up.
+Note: dotnet-dev-1.0.1 installs the runtime 1.1.1.
 
 For other systems please install the necessary [Runtime Binaries](https://github.com/dotnet/core/blob/1.1.1/release-notes/download-archives/1.1.1-download.md).
