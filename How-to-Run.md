@@ -15,17 +15,17 @@ prune=2000
 Finally run it.  
 
 # 2. .NET Core
-NTumbleBit is built upon .NET Core. Go ahead and [get it](https://www.microsoft.com/net/core).
+NTumbleBit is built upon .NET Core.
+You will need:
 
-On Linux or Mac, if you get the error `warning : Unable to find a project to restore!` please run:
-```
-apt-get install dotnet-dev-1.0.0-preview2.1-003177
-```
+1. [NET Core Runtime 1.1.1](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1.1-download.md)
+2. [NET Core SDK 1.1.0 Preview 2.1](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1-preview2.1-download.md) (see below)
 
-On Windows, if you have the same error, please install:
+You can easily install the SDK on ubuntu systems after having installed the runtime by running
 ```
-https://go.microsoft.com/fwlink/?LinkID=835014
+sudo apt-get install dotnet-dev-1.0.0-preview2.1-003177
 ```
+If you have any issue, please check the [FAQ](https://github.com/NTumbleBit/NTumbleBit/wiki/FAQ), before posting an issue.
 
 # 3. Clone & Restore
 ```
