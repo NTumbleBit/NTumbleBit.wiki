@@ -161,11 +161,12 @@ outputwallet.rpc.cookiefile=...
 ### Run The Client
 Then run the client again:
 ```
+cd NTumbleBit.CLI
 dotnet run -testnet
 ```
 The client connects to your running bitcoin core and send funds from it (through the TumblerServer) into your output wallet, that you defined in the `client.config` file.
 
-#WARNING  
+# WARNING  
 Do NOT lose connection during the process, you may lose money. You can see if money is still being tumbled by checking bitcoin core's watch only addresses.  
 If the process is over, there should be no money on watch only addresses.  
 By pressing `Enter` you can stop the NTumbleBit.CLI process and running it again with `dotnet run -testnet -onlymonitor` command it will tell the CLI not to start Tumbling more coins, but finish those that are in process.
