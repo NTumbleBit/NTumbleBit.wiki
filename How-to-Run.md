@@ -25,7 +25,7 @@ NTumbleBit is built upon .NET Core.
 
 You will need:
 
-1. [NET Core Runtime 1.1.1](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1.1-download.md) - if possible download "Runtime installer" and install with `sudo dpkg -i`.
+1. [NET Core Runtime 1.1.1](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1.1-download.md) - if possible download "Runtime installer" and install with `sudo dpkg -i` followed by `sudo apt-get -f install`.
 2. [NET Core SDK 1.1.0 Preview 2.1](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1-preview2.1-download.md) - if possible download "SDK Binaries" the second column or you can install the SDK on Ubuntu Linux after having installed the runtime like this:
 
 ```
