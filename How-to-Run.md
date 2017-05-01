@@ -160,6 +160,8 @@ After running NTumbleBit.Client, after each cycle, your output wallet will recei
 
 #### HiddenWallet
 
+Note that until [issue #41](https://github.com/NTumbleBit/NTumbleBit/issues/41) is resolved, HiddenWallet and NTumbleBit cannot use the same version of NET Core, which means you can use another approach for time being (such as run HiddenWallet on another system or use another wallet). Advanced users may also try the [standalone](https://docs.microsoft.com/en-us/dotnet/articles/core/deploying/index#portable-applications) approach.
+
 ```
 git clone https://github.com/nopara73/HiddenWallet/
 cd HiddenWallet/
