@@ -18,7 +18,7 @@ rpcpassword=bitcoinuser
 prune=2000
 ```
 
-Finally, execute bitcoind and allow it catch up with the network.
+Finally, execute bitcoind or bitcoin-qt, allow it catch up with the network and send like 10+ testnet coins to it.
 
 # 2. .NET Core
 NTumbleBit is built upon .NET Core. 
@@ -67,8 +67,7 @@ SUMMARY: Total: 1 targets, Passed: 1, Failed: 0.
 ## Notes before you start
 
 - Your wallet is as secure as your configuration files, so apply appropriate permissions.  
-- We'll be working on the testnet from here on.  
-
+- We'll are working on the testnet from here on.  
 
 ## The Server
 
@@ -85,20 +84,17 @@ Sample configuration file:
 rpc.url=http://localhost:18332/  # assumes Bitcoin Core is on localhost  
 rpc.user=bitcoinuser         # use the credentials from your bitcoin.conf
 rpc.password=bitcoinuser     # use the credentials from your bitcoin.conf
-
 ```
 
+Run the server agian: `dotnet run -testnet`, and keep it running.
+
 ## The Client
-
-### Configure The Client
-
+Run the client, just like you did with the server to generate your configuration files:
 ```
 cd NTumbleBit.CLI
 dotnet run -testnet
 ```
-
-It will prompt you the location of the `client.config` file (normally `~/.ntumblebit/TestNet/client.config`). Edit it:  
-
+It will prompt you the location of the `client.config` file (normally `~/.ntumblebit/TestNet/client.config`).  
 ```
 # Bitcoin Core
 rpc.url=http://localhost:18332/      # assumes Bitcoin Core is on localhost
