@@ -62,19 +62,23 @@ Your results should be something like this:
 SUMMARY: Total: 1 targets, Passed: 1, Failed: 0.
 ```
 
-# 4. Run
+# 4. Configure & Run
 
-Your wallet is as secure as these configuration files, so apply appropriate permissions. 
+## Notes before you start
+
+- Your wallet is as secure as your configuration files, so apply appropriate permissions.  
+- We'll be working on the testnet from here on.  
+
 
 ## The Server
 
-By default the server configuration file can be found at `.ntumblebitserver/TestNet/server.config` in the user's home directory.
-
+First run the server and it will generate the configuration files for you:
 ```
 cd NTumbleBit.TumblerServer
 dotnet run -testnet
 ```
-
+The server's configuration file can be found in the user's home directory at `.ntumblebitserver/TestNet/server.config`. (`%appdata%\NTumbleBitServer\TestNet\server.config` on Windows)  
+  
 Sample configuration file:
 
 ```
