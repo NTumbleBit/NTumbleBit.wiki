@@ -62,8 +62,6 @@ Your results should be something like this:
 SUMMARY: Total: 1 targets, Passed: 1, Failed: 0.
 ```
 
-If one or more fail (they should not, though) don't get stuck, just continue on.
-
 # 4. Run
 
 Your wallet is as secure as these configuration files, so apply appropriate permissions. 
