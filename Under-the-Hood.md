@@ -1,3 +1,5 @@
+## Under the Hood (or [watch the video presentation](https://player.vimeo.com/video/215151763))
+
 When the client connects to a Tumbler for the first time it static information about it: RSA keys, tumbling internal settings, the tumbling fees, the payment denomination, the definition of a cycle. All users share those same settings. (Class ClassicTumblerParameters)
 
 One user should make one payment per cycle, to maximize his privacy, whose amount is fixed by the tumbler parameters (next called Denomination).
