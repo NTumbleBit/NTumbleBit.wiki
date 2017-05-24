@@ -107,46 +107,18 @@ outputwallet.extpubkey=              # obtain from wallet (refer to Copay exampl
 outputwallet.keypath=                # obtain from wallet  (refer to Copay example)
 ```
 
-The `outputwallet.extpubkey` and `outputwallet.keypath` defines the wallet where you will mix out your bitcoins from your bitcoin core. Probably every major Bitcoin wallet provides a way to acquire their extpubkey and keypath. Note that you *cannot* use extpubkey from Bitcoin Core because it is hashed.
+The `outputwallet.extpubkey` and `outputwallet.keypath` define the wallet where you will mix out your bitcoins from your Bitcoin Core. Probably every major Bitcoin wallet provides a way to acquire their extpubkey and keypath. Note that you *cannot* use extpubkey from Bitcoin Core because it is hashed.
 
-You can use Copay or [HiddenWallet](https://github.com/nopara73/HiddenWallet) to get the extpubkey, or use RPC interface on another instance of Bitcoin Core. 
+You can use Copay or HiddenWallet to get the extpubkey, or use RPC interface on another instance of Bitcoin Core. 
 
-#### Copay
+### Copay
 
-Create a new testnet wallet:
+[Download](https://copay.io/) and install Copay.  
+Create a testnet wallet and acquire the extpubkey: [Copay setup for NTumbleBit Tutorial](http://imgur.com/a/V5LNt)  
+  
+![](http://i.imgur.com/Qlgi9ec.png)
 
-Click on the top left button to open the menu, and click on `Add new wallet`.
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/1.png)
-
-Click on `Create new Wallet`.
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/2.png)
-
-Click on `Advanced options`, activate `Testnet`.
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/3.png)
-
-You have now your new wallet on testnet which should be empty (contrary to the following screen).
-
-Select the top right settings:
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/4.png)
-
-Click on `Advanced`:
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/5.png)
-
-Click on `Wallet information`:
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/6.png)
-
-Now you can copy the extpubkey by clicking on it.
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/7.png)
-
-Use it in your `client.config` file.
-
+Use the extpubkey in your `client.config` file:
 ```
 outputwallet.extpubkey=tpubDCv6h3AqFXzjQpLnubExzkdyHsngEicFHDsHaGgTMtiSbBXcqN3XuzGPW6hv85R7F8DuQcnJGSXV9knSoG54auiDfzSRsVFvb9QtDBwnukp
 outputwallet.keypath=0
@@ -156,7 +128,7 @@ After running NTumbleBit.Client, after each cycle, your output wallet will recei
 
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/8.png)
 
-#### HiddenWallet
+### HiddenWallet
 
 Note that until [issue #41](https://github.com/NTumbleBit/NTumbleBit/issues/41) is resolved, HiddenWallet and NTumbleBit cannot use the same version of NET Core, which means you can use another approach for time being (such as run HiddenWallet on another system or use another wallet). Advanced users may also try the [standalone](https://docs.microsoft.com/en-us/dotnet/articles/core/deploying/index#portable-applications) approach.
 
