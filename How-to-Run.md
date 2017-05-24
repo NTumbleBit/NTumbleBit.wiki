@@ -109,7 +109,9 @@ outputwallet.keypath=                # obtain from wallet  (refer to Copay examp
 
 The `outputwallet.extpubkey` and `outputwallet.keypath` define the wallet where you will mix out your bitcoins from your Bitcoin Core. Probably every major Bitcoin wallet provides a way to acquire their extpubkey and keypath. Note that you *cannot* use extpubkey from Bitcoin Core because it is hashed.
 
-You can use Copay or HiddenWallet to get the extpubkey, or use RPC interface on another instance of Bitcoin Core. 
+You can use Copay or HiddenWallet as your output wallet to get the extpubkey, or use RPC interface on another instance of Bitcoin Core.  
+While for testing TumbleBit it does not matter which wallet you choose to be your output wallet, to protect your privacy you should choose HiddenWallet, since it's a [full block downloading SPV wallet](https://medium.com/@nopara73/bitcoin-privacy-landscape-in-2017-zero-to-hero-guidelines-and-research-a10d30f1e034), what basically means third parties are not able to link together all your Bitcoin addresses through network analysis.  
+Of course you could use a full node, like Bitcoin Core (which is, as stated above not possible) or other full block downloading SPV wallets. At the time of writing there are no other this type of wallet released, but HiddenWallet only in the works, which are Stratis: Breeze wallet and Jonas Schnelli's SPV mode extension to Bitcoin Core.  
 
 ### Copay
 
