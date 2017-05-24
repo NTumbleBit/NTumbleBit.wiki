@@ -101,7 +101,7 @@ rpc.url=http://localhost:18332/      # assumes Bitcoin Core is on localhost
 rpc.user=bitcoinuser                 # use the credentials from your bitcoin.conf
 rpc.password=bitcoinuser             # use the credentials from your bitcoin.conf
 # Tumbler Server 
-tumbler.server=http://localhost:5000 # assumes Tumbler Server is on localhost
+tumbler.server=http://localhost:37123 # assumes Tumbler Server is on localhost
 # Wallet
 outputwallet.extpubkey=              # obtain from wallet (refer to Copay example)
 outputwallet.keypath=                # obtain from wallet  (refer to Copay example)
