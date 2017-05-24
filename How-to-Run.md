@@ -111,7 +111,7 @@ The `outputwallet.extpubkey` and `outputwallet.keypath` define the wallet where 
   
 You can use Copay or HiddenWallet as your output wallet to get the extpubkey.  
 While for testing TumbleBit it does not matter which wallet you choose to be your output wallet, to protect your privacy you should choose HiddenWallet, since it's a [full block downloading SPV wallet](https://medium.com/@nopara73/bitcoin-privacy-landscape-in-2017-zero-to-hero-guidelines-and-research-a10d30f1e034), what basically means third parties are not able to link together all your Bitcoin addresses through network analysis.  
-Of course you could use a full node, like Bitcoin Core (which is, as stated above not possible) or other full block downloading SPV wallets. At the time of writing there are no other this type of wallet released, but HiddenWallet only in the works, which are Stratis: Breeze wallet and Jonas Schnelli's SPV mode extension to Bitcoin Core.  
+Of course you could use a full node, like Bitcoin Core (which is, as stated above not possible at the moment) or other full block downloading SPV wallets. At the time of writing there are no other this type of wallet released, but HiddenWallet. There are some being worked on: Stratis - Breeze Wallet and Jonas Schnelli's SPV mode extension to Bitcoin Core.  
 
 ### Copay
 
