@@ -1,9 +1,10 @@
 ## Under the Hood (or [watch the video presentation](https://player.vimeo.com/video/215151763))
 
-When the client connects to a Tumbler for the first time it static information about it: RSA keys, tumbling internal settings, the tumbling fees, the payment denomination, the definition of a cycle. All users share those same settings. (Class ClassicTumblerParameters)
-
+When the client connects to a Tumbler for the first time it states information about it: RSA keys, tumbling internal settings, the tumbling fees, the payment denomination, the definition of a cycle.  
+All users share those same settings. (Class ClassicTumblerParameters)  
+  
 One user should make one payment per cycle, to maximize his privacy, whose amount is fixed by the tumbler parameters (next called Denomination).
-One payment in tumbler mode sends money from one address of the user to another, unlinked address owned by him. (called "client cashout address")
+One payment in tumbler mode sends money from one address of the user to another, unlinked address owned by him. (Called: "client cashout address")
 
 This is done by creating two time locked escrow. (User Source => Tumbler and Tumbler => User Destination)
 TumbleBit, through [crypto magic detailed in the white paper](https://eprint.iacr.org/2016/575.pdf), allows the user to hide where the money goes.
@@ -19,10 +20,10 @@ A cycle is divided into several phases:
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/Phases.png)
 
 1. *At registration phase*, Bob registers for the cycle and get an unsigned voucher, which, later signed will serve him later as a proof of escrow,
-2. *At client channel establishment phase*, Alice creates an time locked escrow with the tumbler of amount Denomination + TumblingFee, blind the voucher received in the Registration phase, and ask to Tumbler to sign the voucher.
-3. *At tumbler channel establishment phase*, Bob unblinds the signed voucher and give it to the tumbler, the tumbler now knows that some Alice made a corresponding escrow. Tumbler can now create a time locked escrow of amount Denomination, with the Bob. Bob ask the tumbler a puzzle to solve against the bitcoin escrowed by the tumbler, as explained in the tumblebit white paper.
+2. *At client channel establishment phase*, Alice creates a time locked escrow with the tumbler of amount Denomination + TumblingFee, blinds the voucher received in the Registration phase, and asks the Tumbler to sign the voucher.
+3. *At tumbler channel establishment phase*, Bob unblinds the signed voucher and give it to the tumbler, the tumbler now knows that some Alice made a corresponding escrow. Tumbler can now create a time locked escrow of amount Denomination, with Bob. Bob asks the tumbler a puzzle to solve against the bitcoin escrowed by the tumbler, as explained in the tumblebit white paper.
 
-This voucher protocol makes sure that a user has to escrow bitcoins first in order to ask the Tumbler to locks his coin in an escrow. Now the escrow is done.
+This voucher protocol makes sure that a user has to escrow bitcoins first in order to ask the Tumbler to lock his coin in an escrow. Now the escrow is done.
 
 4. *At payment phase*, Alice sends money to the tumbler through the puzzle solver protocol. Simultaneously, the tumbler cashout by claiming the escrowed coin of Alice. (This transaction is called "Tumbler Cashout")
 5. *At the client cashout phase*, Bob, armed with the solved puzzle can cashout the coins escrowed by the tumbler with the "Client cashout" transaction.
@@ -31,10 +32,10 @@ Several of such cycle are overlapped and running concurrently.
 
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/OverlappedPhases.png)
 
-Let's dive in the Payment phase: at one point, Alice is convinced that if she knows the preimage of some hash, then she will be able to solve a puzzle that Bob can use to unlock his coins. She can thus create a transaction, signed by her, spending the coins in her escrow to an output which can be spend in exchange of the pre-image. We call this transaction the "offer transaction".
+Let's dive in the Payment phase: at one point, Alice is convinced that if she knows the preimage of some hash, then she will be able to solve a puzzle that Bob can use to unlock his coins. She can thus create a transaction, signed by her, spending the coins in her escrow to an output which can be spent in exchange for the pre-image. We call this transaction the "offer transaction".
 The Tumbler, knowing the pre-image Alice wants, can create a "fullfill transaction" which reveal the preimages in the scriptSig, and sends to an output of his choice.
 
-This is a sort of [Zero Knowledge Contingent Payment](https://bitcoincore.org/en/2016/02/26/zero-knowledge-contingent-payments-announcement/), if the Tumbler cashout, he need to reveal a secret he owns at the same time. (in this case, the preimage Alice wants)
+This is a sort of [Zero Knowledge Contingent Payment](https://bitcoincore.org/en/2016/02/26/zero-knowledge-contingent-payments-announcement/), if the Tumbler cashouts, he needs to reveal a secret he owns at the same time. (In this case, the preimage Alice wants.)
 
 You can see such fullfillment transaction [here](http://n.bitcoin.ninja/checktx?txid=3887c2c3b57a14edb9d2164de5ac46b59b72e040a3a721460642aec3b0b3b105).
 
@@ -42,6 +43,6 @@ Here is a summary of all transactions involved for Alice => Tumbler:
 
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/AliceTumbler3.png)
 
-On the other hand, Tumbler => Bob channel is easier as it does not involved the exchange of a secret through a payment:
+On the other hand, Tumbler => Bob channel is easier as it did not involve the exchange of a secret through a payment:
 
 ![](https://aois.blob.core.windows.net/public/NTumbleBit/TumblerBob.png)
