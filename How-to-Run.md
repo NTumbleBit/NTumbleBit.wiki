@@ -116,7 +116,7 @@ Of course you could use a full node, like Bitcoin Core or other full block downl
 | HiddenWallet  | CoPay         |
 | ------------- |---------------|
 |1. Follow [the setup instructions for HiddenWallet](https://github.com/nopara73/HiddenWallet/blob/master/README.md).|1.  [Download](https://copay.io/) and install Copay.|
-|2. Create a testnet wallet and acquire the extpubkey: [Copay Testnet Setup for NTumbleBit OutputWallet](http://imgur.com/a/V5LNt)|2. Create a testnet wallet and acquire the extpubkey: [Copay Testnet Setup for NTumbleBit OutputWallet](http://imgur.com/a/V5LNt)|
+|2. Create a testnet wallet and acquire the extpubkey: [HiddenWallet Testnet Setup for NTumbleBit OutputWallet](http://imgur.com/a/IYMXy)|2. Create a testnet wallet and acquire the extpubkey: [Copay Testnet Setup for NTumbleBit OutputWallet](http://imgur.com/a/V5LNt)|
 |![](http://i.imgur.com/Qr0P7I6.png)|![](http://i.imgur.com/Qlgi9ec.png)| 
 |3. Use the extpubkey in your `client.config` file:|3. Use the extpubkey in your `client.config` file:|
 
