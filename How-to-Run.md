@@ -107,76 +107,32 @@ outputwallet.extpubkey=              # obtain from wallet (refer to Copay exampl
 outputwallet.keypath=                # obtain from wallet  (refer to Copay example)
 ```
 
-The `outputwallet.extpubkey` and `outputwallet.keypath` define the wallet where you will mix out your bitcoins from your Bitcoin Core. Probably every major Bitcoin wallet provides a way to acquire their extpubkey and keypath. Note that you *cannot* use extpubkey from Bitcoin Core because it is hashed.  
+The `outputwallet.extpubkey` and `outputwallet.keypath` define the wallet where you will mix out your bitcoins from your Bitcoin Core. Probably every major Bitcoin wallet provides a way to acquire their extpubkey and keypath. Note that you *cannot* use extpubkey from Bitcoin Core because it is hashed, but you can do it in another way, see details below.  
   
 You can use Copay or HiddenWallet as your output wallet to get the extpubkey.  
 While for testing TumbleBit it does not matter which wallet you choose to be your output wallet, to protect your privacy you should choose HiddenWallet, since it's a [full block downloading SPV wallet](https://medium.com/@nopara73/bitcoin-privacy-landscape-in-2017-zero-to-hero-guidelines-and-research-a10d30f1e034), what basically means third parties are not able to link together all your Bitcoin addresses through network analysis.  
-Of course you could use a full node, like Bitcoin Core (which is, as stated above not possible at the moment) or other full block downloading SPV wallets. At the time of writing there are no other this type of wallet released, but HiddenWallet. There are some being worked on: Stratis - Breeze Wallet and Jonas Schnelli's SPV mode extension to Bitcoin Core.  
+Of course you could use a full node, like Bitcoin Core or other full block downloading SPV wallets. At the time of writing there are no other this type of wallets released, but HiddenWallet. There are some being worked on: [Stratis - Breeze Wallet](https://github.com/stratisproject/Breeze) and [Jonas Schnelli's SPV mode extension to Bitcoin Core](https://github.com/bitcoin/bitcoin/pull/9076). 
 
-### Copay
+| HiddenWallet  | CoPay         |
+| ------------- |---------------|
+|1. Follow [the setup instructions for HiddenWallet](https://github.com/nopara73/HiddenWallet/blob/master/README.md).|1.  [Download](https://copay.io/) and install Copay.|
+|2. Create a testnet wallet and acquire the extpubkey: [Copay Testnet Setup for NTumbleBit OutputWallet](http://imgur.com/a/V5LNt)|2. Create a testnet wallet and acquire the extpubkey: [Copay Testnet Setup for NTumbleBit OutputWallet](http://imgur.com/a/V5LNt)|
+|![](http://i.imgur.com/Qr0P7I6.png)|![](http://i.imgur.com/Qlgi9ec.png)| 
+|3. Use the extpubkey in your `client.config` file:|3. Use the extpubkey in your `client.config` file:|
 
-[Download](https://copay.io/) and install Copay.  
-Create a testnet wallet and acquire the extpubkey: [Copay setup for NTumbleBit Tutorial](http://imgur.com/a/V5LNt)  
-  
-![](http://i.imgur.com/Qlgi9ec.png)
-
-Use the extpubkey in your `client.config` file:
+For HiddenWallet leave the `outputwallet.keypath` empty:
+```
+outputwallet.extpubkey=tpubDCxfJRsapaxp5cDRBkt6x4RxHu9d3cZnzSVfcxib2nGTY1vALSZ6n7CxNZnw8n4AXcxmKA548fDTr2kCRL9wHKG3PbTdihG4RZL5pSAAGJ5
+outputwallet.keypath=
+```
+CoPay:
 ```
 outputwallet.extpubkey=tpubDCv6h3AqFXzjQpLnubExzkdyHsngEicFHDsHaGgTMtiSbBXcqN3XuzGPW6hv85R7F8DuQcnJGSXV9knSoG54auiDfzSRsVFvb9QtDBwnukp
 outputwallet.keypath=0
 ```
 
-After running NTumbleBit.Client, after each cycle, your output wallet will receive some coins. It can takes a while depending how much long the cycle is. (On testnet, it will take 24 blocks to get your first coins in the output wallet, followed by one coin every 2 blocks.)
-
-![](https://aois.blob.core.windows.net/public/NTumbleBit/8.png)
-
-### HiddenWallet
-
-Note that until [issue #41](https://github.com/NTumbleBit/NTumbleBit/issues/41) is resolved, HiddenWallet and NTumbleBit cannot use the same version of NET Core, which means you can use another approach for time being (such as run HiddenWallet on another system or use another wallet). Advanced users may also try the [standalone](https://docs.microsoft.com/en-us/dotnet/articles/core/deploying/index#portable-applications) approach.
-
-```
-git clone https://github.com/nopara73/HiddenWallet/
-cd HiddenWallet/
-git checkout NTumbleBitTest
-cd src/HiddenWallet/
-dotnet restore
-dotnet run
-```
-
-Edit the `Config.json` of HiddenWallet like this:
-
-```
-{
-  "DefaultWalletFileName": "Wallet.json",
-  "Network": "TestNet",
-  "ConnectionType": "Http",
-  "CanSpendUnconfirmed": "True",
-  "UseTor": "False",
-  "TorHost": "127.0.0.1",
-  "TorSocksPort": "9050",
-  "TorControlPort": "9051",
-  "TorControlPortPassword": "ILoveBitcoin21"
-}
-```
-
-Generate wallet and get the extpubkey
-
-```
-dotnet run generate-wallet
-dotnet run show-extpubkey
-```
-
-Copypaste the extpubkey to `outputwallet.extpubkey=` in NTumbleBit's `client.config`.  
-
-And for the path specify simply `3`, what is the path of the non hardened keys in HiddenWallet, what NTumbleBit's CLI requires:  
-`outputwallet.keypath=3`  
-
-Miscellaneous:  
-
-`dotnet run receive`  
-`dotnet run show-balances`  
-`dotnet run send btc=0.1 address=mmSpEv8onq4oPMd5fb7Z6wLf49a4Ss7UPL`  
-`dotnet run send btc=all address=mmSpEv8onq4oPMd5fb7Z6wLf49a4Ss7UPL`  
+By running NTumbleBit.CLI, after each cycle, your output wallet will receive some coins.  
+It can take a while depending how long a cycle is. (With the current default settings on testnet, it will take 24 blocks to get your first coins in the output wallet, followed by one coin every 2 blocks.)
 
 #### Bitcoin Core wallet over RPC
 
@@ -192,21 +148,20 @@ outputwallet.rpc.cookiefile=...
 
 Note that RPC calls to and from Bitcoin Core are not encrypted. You can separately encrypt the link between Client and Bitcoin Core Wallet by using OpenVPN or creating an SSH tunnel.
 
-### Run The Client
+### Running The Client
 
-Then run the client again:
+Now run the client again:
 
 ```
 cd NTumbleBit.CLI
 dotnet run -testnet
 ```
 
-The client connects to your running bitcoin core and send funds from it (through the TumblerServer) into your output wallet, that you defined in the `client.config` file.
+The client connects to your running bitcoin core and send funds from it (through the TumblerServer) into your output wallet, that you defined in the `client.config` file.  
+  
+By pressing `Enter` you can stop the NTumbleBit.CLI process and running it again with `dotnet run -testnet -onlymonitor` command it will tell the CLI not to start Tumbling more coins, but finish those that are in process.
 
 # WARNING  
 
-Do NOT lose connection during the process or you may lose money. You can see if money is still being tumbled by checking Bitcoin Core's watch only addresses.  
-
+Do NOT lose connection during the process or you may lose money in case of malicious server. You can see if money is still being tumbled by checking Bitcoin Core's watch only addresses.  
 Once the process is over, there should be no money on watch only addresses.  
-
-By pressing `Enter` you can stop the NTumbleBit.CLI process and running it again with `dotnet run -testnet -onlymonitor` command it will tell the CLI not to start Tumbling more coins, but finish those that are in process.
