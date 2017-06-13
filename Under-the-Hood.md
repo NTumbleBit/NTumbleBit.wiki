@@ -34,6 +34,7 @@ Several of such cycle are overlapped and running concurrently.
 
 Let's dive in the Payment phase: at one point, Alice is convinced that if she knows the preimage of some hash, then she will be able to solve a puzzle that Bob can use to unlock his coins. She can thus create a transaction, signed by her, spending the coins in her escrow to an output which can be spent in exchange for the pre-image. We call this transaction the "offer transaction".
 The Tumbler, knowing the pre-image Alice wants, can create a "fullfill transaction" which reveal the preimages in the scriptSig, and sends to an output of his choice.
+If the Client and the Tumbler are cooperative, the Tumbler can give the solution to the puzzle to Alice out of the Blockchain, and in exchange, Alice can give her signature to unlock the client escrow for the Tumbler, this is called "escape transaction", and is more efficient on Blockchain space as offer and fulfill transactions don't have to be broacasted.
 
 This is a sort of [Zero Knowledge Contingent Payment](https://bitcoincore.org/en/2016/02/26/zero-knowledge-contingent-payments-announcement/), if the Tumbler cashouts, he needs to reveal a secret he owns at the same time. (In this case, the preimage Alice wants.)
 
