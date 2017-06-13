@@ -23,21 +23,7 @@ Finally, execute bitcoind or bitcoin-qt, allow it catch up with the network and 
 # 2. .NET Core
 NTumbleBit is built upon .NET Core. 
 
-You will need:
-
-1. [NET Core Runtime 1.1.1](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1.1-download.md) - if possible download "Runtime installer" and install with `sudo dpkg -i` followed by `sudo apt-get -f install`.
-2. [NET Core SDK 1.1.0 Preview 2.1](https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.1-preview2.1-download.md) - if possible download "SDK Binaries" the second column or you can install the SDK on Ubuntu Linux after having installed the runtime like this:
-
-```
-sudo sh -c 'echo "deb [arch=amd64] https://apt-mo.trafficmanager.net/repos/dotnet-release/ xenial main" > /etc/apt/sources.list.d/dotnetdev.list'
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 417A0893
-sudo apt-get update
-sudo apt-get install dotnet-dev-1.0.0-preview2.1-003177
-```
-
-By default these two packages are installed under `/usr/share/dotnet/` (subdirectories `dotnet` and `sdk`, respectively). If you encounter problems related to this ensure that you have the correct versions (especially of the SDK). Useful information related to NET Core Runtime can be obtained with `dotnet --info` and `dotnet --version`. 
-
-Please check these details and read the [FAQ](https://github.com/NTumbleBit/NTumbleBit/wiki/FAQ) before creating a new issue.
+You will need to install it on your system following [these instructions](https://www.microsoft.com/net/core).
 
 # 3. Clone & Restore
 
