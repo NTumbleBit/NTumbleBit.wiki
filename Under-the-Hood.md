@@ -45,4 +45,4 @@ Here is a summary of all transactions involved for Alice => Tumbler:
 
 On the other hand, Tumbler => Bob channel is easier as it did not involve the exchange of a secret through a payment:
 
-![](https://aois.blob.core.windows.net/public/NTumbleBit/TumblerBob.png)
+![](https://aois.blob.core.windows.net/public/NTumbleBit/TumblerBob2.png)
