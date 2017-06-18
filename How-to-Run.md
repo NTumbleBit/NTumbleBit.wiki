@@ -147,6 +147,30 @@ The client connects to your running bitcoin core and send funds from it (through
   
 By pressing `Enter` you can stop the NTumbleBit.CLI process and running it again with `dotnet run -testnet -onlymonitor` command it will tell the CLI not to start Tumbling more coins, but finish those that are in process.
 
+### Configuring Privoxy and TOR
+
+To ensure unlinkability between the two identities communicating with the tumbler, you have to use a HTTP proxy  masking the IP of one of your two identities. We recommend you hide the real IP of Alice.
+
+Here is how to make sure the the communications of Alice pass through TOR.
+
+1. Download and install [privoxy](https://www.privoxy.org/)
+2. Download and install [TOR](https://www.torproject.org/)
+3. Start TOR
+4. Start Privoxy
+4. Configure privoxy to use TOR
+In the `config.txt` of Privoxy, uncomment the following line
+```
+forward-socks5t   /               127.0.0.1:9050 .
+```
+If you are using the TOR bundle (the browser), change the port to *9150* instead of 9050.
+
+Then you have to configure TumbleBit `client.config`:
+
+```
+alice.proxy.server=http://127.0.0.1:8118/
+```
+TumbleBit.CLI will ensure Alice and Bob indeed have different IP at startup.
+
 # WARNING  
 
 Do NOT lose connection during the process or you may lose money in case of malicious server. You can see if money is still being tumbled by checking Bitcoin Core's watch only addresses.  
