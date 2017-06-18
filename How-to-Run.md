@@ -171,7 +171,61 @@ alice.proxy.server=http://127.0.0.1:8118/
 ```
 TumbleBit.CLI will ensure Alice and Bob indeed have different IP at startup.
 
+# 5. Command line interface
+
+The server (NTumbleBit.TumblerServer) and the Client (NTumbleBit.CLI) have access to a command line interface when started which allow you to monitor where your money is flowing.
+
+After starting those executable, you can run commands at any time. To get more information:
+```
+>>> help
+```
+Examples
+```
+>>> status 1128572
+Phases:
+Registration-ClientChannelEstablishment-TumblerChannelEstablishment-PaymentPhase-TumblerCashoutPhase-ClientCashoutPhase
+
+Records:
+========
+TumblerEscrow
+        Transaction ca5ad1d2149dd89af7792e9da7640c1c909df5d6b6a1d7ceb74b70e7bea3b348
+        ScriptPubKey 2MwFuFoBSLD2c2QkgN1QDn2gffKM48VhrJw
+
+TumblerCashout
+        Transaction a7111cd317c38412fd06b2c01104faaefdfa194ab1e9b031810416fadd0eb22c
+        ScriptPubKey myJtrRuJjkM1yzC8YCES25757MyiX8psDJ
+
+ClientEscrow
+        Transaction 558909c66bf856b0ca8ebf51ae46fba2e04ae036c291d04495af2e88f1483d61
+        ScriptPubKey 2NFTFWB6zPwixXemVe3SdsoaBAzPpEP9dTW
+
+ClientRedeem
+        Transaction 42def38ca5ed03f628a41b0c801fe402046cef28139447922c1ff7a0db2f0902
+        ScriptPubKey mnoQBRBNNqrdsprvhkFRCX7g3EFiTg6GTY
+
+ClientOfferRedeem
+        Transaction a9d40b8f768d7ac9e7d3ae36f3c8336c053c5d9cde0fed07dffcdb6f0ac983b5
+        Transaction a4b401cb0112f28c5165e8d23dfced8c01ced63d087fb2375eadfe2d75f327d7
+        ScriptPubKey mntPu2fWHT9v2uNuhugAz5YQvpJCN88BKz
+
+========
+```
+
+```
+>>> status a7111cd317c38412fd06b2c01104faaefdfa194ab1e9b031810416fadd0eb22c
+Cycle 1128572
+Type TumblerCashout
+4593 Confirmations
+Timelock Height : 37
+Hex 010000000148b3a3bee7704bb7ced7a1b6d6f59d901c0c64a79d2e79f79ad89d14d2d15aca00000000fd0a0100483045022100e373205276240ff9f279e313f1307d9c0d120dc4eba02b9352c777b30a5fc19b022000d4c6ba6581f18f1247d230c911fb5d877cec6909a09d376832bbd34c156095014730440220210976c2fecf7a510c6c55519c5defd43298ad512977e4072263d41ad324d32402206b7058dbf563d6ff97e06765be5b60cc033777f6b4bb4aa915c0cc36fbeeed20014c767453876352210232d9633a9e9c1e3a136b8363ce991d22e114dbe8aa3577b903bacd9da94b2f3d2102b2c4805751f0810c663d19b6082c3faba377f22b5aaf3989f206fb3313cac4dd52ae6703903811b175210341c911e29a73458827f55cafb0b293f591e34a8d7bf612545e3c6b299577a536ac68ffffffff0140def505000000001976a914c32a6645ea0fba2116479683a77d9c7e6ff88aef88ac25000000
+```
+
 # WARNING  
 
 Do NOT lose connection during the process or you may lose money in case of malicious server. You can see if money is still being tumbled by checking Bitcoin Core's watch only addresses.  
-Once the process is over, there should be no money on watch only addresses.  
+Once the process is over, there should be no money on watch only addresses.
+
+If you want to stop mixing, type the following command, and wait that your bitcoin core input wallet have no "Watch Only" funds in transit.
+```
+>>> stop mixer
+```
