@@ -59,7 +59,7 @@ SUMMARY: Total: 1 targets, Passed: 1, Failed: 0.
 
 First run the server and it will generate the configuration files for you:
 ```
-cd NTumbleBit.TumblerServer
+cd NTumbleBit.ClassicTumbler.Server.CLI
 dotnet run -testnet
 ```
 The server's configuration file can be found in the user's home directory at `.ntumblebitserver/TestNet/server.config`. (`%appdata%\NTumbleBitServer\TestNet\server.config` on Windows)  
@@ -139,7 +139,7 @@ Note that RPC calls to and from Bitcoin Core are not encrypted. You can separate
 Now run the client again:
 
 ```
-cd NTumbleBit.CLI
+cd NTumbleBit.ClassicTumbler.Client.CLI
 dotnet run -testnet
 ```
 
