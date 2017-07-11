@@ -153,7 +153,31 @@ By default, NTumbleBit server and client auto configure on the local TOR instanc
 However, it is possible to setup Alice and Bob to use SOCKS or HTTP proxy if you have an existing infrastructure.
 This is for advanced users, use manually configured proxies only if you know what you are doing.
 
-### Configuring an SOCKS proxy
+### Configuring a TOR proxy
+
+This is the default and recommended way to maintain privacy on TumbleBit.
+By default, NTumbleBit will try to connect to Tor Control through port 9051, and try to authenticate without password, or with default cookie authentication.
+
+So out of the box, NTumbleBit is expecting you to run tor [expert bundle](https://www.torproject.org/download/download.html) (not tor browser), through
+
+```
+tor -controlport 9051 -cookieauthentication 1
+```
+or
+```
+tor -controlport 9051
+```
+
+You can customize password authentication or a custom cookie file for alice or bob, in the following way:
+
+```
+alice.proxy.type=tor
+alice.proxy.server=127.0.0.1:9051
+alice.proxy.password=mypassword
+alice.proxy.cookiefile=/path/to/my/cookie
+```
+
+### Configuring a SOCKS proxy
 
 You can hide Bob or Alice by using TOR's SOCKS proxy.
 If you are using the TOR bundle (the browser), change the port to *9150* instead of 9050.
