@@ -147,6 +147,12 @@ The client connects to your running bitcoin core and send funds from it (through
   
 By pressing `Enter` you can stop the NTumbleBit.CLI process and running it again with `dotnet run -testnet -onlymonitor` command it will tell the CLI not to start Tumbling more coins, but finish those that are in process.
 
+## Advanced features
+
+By default, NTumbleBit server and client auto configure on the local TOR instance.
+However, it is possible to setup Alice and Bob to use SOCKS or HTTP proxy if you have an existing infrastructure.
+This is for advanced users, use manually configured proxies only if you know what you are doing.
+
 ### Configuring an SOCKS proxy
 
 You can hide Bob or Alice by using TOR's SOCKS proxy.
@@ -159,8 +165,7 @@ alice.proxy.server=127.0.0.1:9050
 
 ### Configuring a HTTP proxy (ie privoxy)
 
-Note that using an HTTP proxy is an advanced feature.
-Here is how to make sure the messages of Alice use Privoxy as an HTTP proxy which send the traffic through TOR.
+Here is how to make sure the messages of Alice uses Privoxy as an HTTP proxy which send the traffic through TOR.
 
 1. Download and install [privoxy](https://www.privoxy.org/)
 2. Download and install [TOR](https://www.torproject.org/)
