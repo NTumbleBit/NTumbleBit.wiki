@@ -147,11 +147,20 @@ The client connects to your running bitcoin core and send funds from it (through
   
 By pressing `Enter` you can stop the NTumbleBit.CLI process and running it again with `dotnet run -testnet -onlymonitor` command it will tell the CLI not to start Tumbling more coins, but finish those that are in process.
 
-### Configuring Privoxy and TOR
+### Configuring an SOCKS proxy
 
-To ensure unlinkability between the two identities communicating with the tumbler, you have to use a HTTP proxy  masking the IP of one of your two identities. We recommend you hide the real IP of Alice.
+You can hide Bob or Alice by using TOR's SOCKS proxy.
+If you are using the TOR bundle (the browser), change the port to *9150* instead of 9050.
 
-Here is how to make sure the the communications of Alice pass through TOR.
+```
+alice.proxy.type=socks
+alice.proxy.server=127.0.0.1:9050
+```
+
+### Configuring a HTTP proxy (ie privoxy)
+
+Note that using an HTTP proxy is an advanced feature.
+Here is how to make sure the messages of Alice use Privoxy as an HTTP proxy which send the traffic through TOR.
 
 1. Download and install [privoxy](https://www.privoxy.org/)
 2. Download and install [TOR](https://www.torproject.org/)
@@ -167,6 +176,7 @@ If you are using the TOR bundle (the browser), change the port to *9150* instead
 Then you have to configure TumbleBit `client.config`:
 
 ```
+alice.proxy.type=http
 alice.proxy.server=http://127.0.0.1:8118/
 ```
 TumbleBit.CLI will ensure Alice and Bob indeed have different IP at startup.
