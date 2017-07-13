@@ -77,7 +77,7 @@ Run the server agian: `dotnet run -testnet`, and keep it running.
 ## The Client
 Run the client, just like you did with the server to generate your configuration files:
 ```
-cd NTumbleBit.CLI
+cd NTumbleBit.ClassicTumbler.Client.CLI
 dotnet run -testnet
 ```
 It will prompt you the location of the `client.config` file (normally `~/.ntumblebit/TestNet/client.config`).  
