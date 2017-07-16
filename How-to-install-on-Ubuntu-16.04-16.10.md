@@ -370,7 +370,7 @@ outputwallet.keypath=0
 Save it. Now go to
 
 ```
-~/NTumbleBit/NTumbleBit.ClassicTumbler.Client.CLI
+cd ~/NTumbleBit/NTumbleBit.ClassicTumbler.Client.CLI
 dotnet run -testnet
 ```
 
