@@ -1,4 +1,6 @@
 ![](https://s9.postimg.org/m2nyprq9r/Screen_Shot_2017-07-17_at_01.17.16.png)
+
+Looking for a server? Please contact BadAss.Sx on Stratis Slack
 # Configure your nTumbleBit server & client
 
 This is a step by step instruction how to install the nTumbleBit server and client on an Ubuntu 16.04/16.10 server. I used a 2c/4t, 32GB memory and 100GB SSD server for this. 
