@@ -7,6 +7,7 @@
   * How to Run
   * Under the Hood
 * OS specific install
-  * [Ubuntu](How-to-install-on-Ubuntu-16.04-16.10)
+  * [Ubuntu/Debian](How-to-install-on-Ubuntu-16.04-16.10)
+  * CentOS/Red Hat
 * [FAQ](FAQ)
 
