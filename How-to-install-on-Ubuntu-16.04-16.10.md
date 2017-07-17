@@ -312,7 +312,7 @@ info: Client:         Phase Registration, ending in 2 blocks
 info: Client:         Registered
 ```
 
-Your nTumbleBit server and client are configured and working. Be sure you have at least 30-50 TBTC's in your Bitcoin Core wallet to get it tumbling. Happy testing!
+Your nTumbleBit server and client are configured and working. Be sure you have at least 30-50 TBTC's in your Bitcoin Core wallet to get it tumbling. When tumbling is ready the tBTC's are being send to your Copay wallet on your phone/pc. Just send them back to your server to keep it going. Happy testing!
 
 If you find bugs, please contact Nicolas Dorier or Nopara73 in the Stratis Slack. 
 
