@@ -245,7 +245,7 @@ Download the Copay app from the [iOS App Store](https://itunes.apple.com/us/app/
 
 # Configuring and starting the nTumbleBit client
 
-You can do this in your SSH terminal, but better do this on your server desktop, because you have to paste the Extended Public Key into the clients config file. So do right click on your desktop and start a new terminal and go to your nTumbleBit's client folder and run it.
+Go to the nThumbleBit client folder and start the client
 
 ```
 cd ~/NTumbleBit/NTumbleBit.ClassicTumbler.Client.CLI
