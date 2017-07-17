@@ -241,7 +241,7 @@ Download the Copay app from the [iOS App Store](https://itunes.apple.com/us/app/
 5. Click "Settings"
 6. Select your newly made wallet and click "More options" down under
 7. Click "Wallet information" and scroll to down under
-8. Copy the Extended Public Key and save it in Mousepad or something on your desktop.
+8. Copy the Extended Public Key and mail it to yourself.
 
 # Configuring and starting the nTumbleBit client
 
