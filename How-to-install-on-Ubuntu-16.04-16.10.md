@@ -315,3 +315,5 @@ info: Client:         Registered
 Your nTumbleBit server and client are configured and working. Be sure you have at least 30-50 TBTC's in your Bitcoin Core wallet to get it tumbling. Happy testing!
 
 If you find bugs, please contact Nicolas Dorier or Nopara73 in the Stratis Slack. 
+
+Want to tip me? Please send Stratis to SU5C9MCQ5udMpEyb1quxoVmDHR7kseRVYc
