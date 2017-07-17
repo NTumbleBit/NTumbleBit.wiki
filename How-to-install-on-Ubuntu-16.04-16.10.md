@@ -5,7 +5,7 @@ Looking for a server? Please contact BadAss.Sx on Stratis Slack
 
 This is a step by step instruction how to install the nTumbleBit server and client on an Ubuntu 16.04/16.10 server. I used a 2c/4t, 32GB memory and 100GB SSD server for this. 
 
-Be sure to install a minimal installation of Ubuntu with SSH access. Be sure it is fully up to date. Later on we are going to install XFCE for GUI access (which i don't like at all, but I had to do it. If someone knows a better way, please let me know and i will update this). Also use [this page](https://github.com/SuperNETorg/komodo/wiki/Standard-Security-Setup-for-Nodes) to secure your server. 
+Be sure to install a minimal installation of Ubuntu with SSH access. Be sure it is fully up to date. Also use [this page](https://github.com/SuperNETorg/komodo/wiki/Standard-Security-Setup-for-Nodes) to secure your server. 
 
 Ok, let's start.....we first are going to install Bitcoin Core. Follow the steps one by one and all will be fine.
 
@@ -310,12 +310,6 @@ info: Broadcasters:   Trusted Broadcaster is monitoring 0 entries in 0 seconds
 info: Client:         [[[Updating cycle 1153699]]]
 info: Client:         Phase Registration, ending in 2 blocks
 info: Client:         Registered
-```
-
-Shut down your vncserver
-
-```
-vncserver -kill :1
 ```
 
 Your nTumbleBit server and client are configured and working. Be sure you have at least 30-50 TBTC's in your Bitcoin Core wallet to get it tumbling. Happy testing!
