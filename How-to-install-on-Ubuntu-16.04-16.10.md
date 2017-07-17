@@ -232,7 +232,7 @@ As you can see, the nTumbleBit server successfully connected to Tor and created 
 
 # Installing Copay
 
-Download the Copay app from the [iOS App Store](https://itunes.apple.com/us/app/copay-bitcoin-wallet/id951330296?mt=8) or [Google Play Store](https://play.google.com/store/apps/details?id=com.bitpay.copay). Go to the whole setup process and when that is done do the following:
+Download the Copay app from the [iOS App Store](https://itunes.apple.com/us/app/copay-bitcoin-wallet/id951330296?mt=8) or [Google Play Store](https://play.google.com/store/apps/details?id=com.bitpay.copay). Copay is also available for [https://github.com/bitpay/copay/releases/tag/3.6.2](home pc's). Go through the whole setup process and when it is done do the following:
 
 1. Click the plus sign on the top right
 2. Click "New personal wallet"
