@@ -178,8 +178,10 @@ dotnet restore
 
 # Configure and run the nTumbleBit server
 
-Attention: be sure the TBTC blockchain has been fully downloaded before you go further.
+Attention: be sure the tBTC blockchain has been fully downloaded before you go further.
 Let us run the server first, so it creates the config file we need
+
+Attention2: skip this server setup if you only want to participate into the stress server test.
 
 ```
 cd NTumbleBit.ClassicTumbler.Server.CLI
