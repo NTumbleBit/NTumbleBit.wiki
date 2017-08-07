@@ -14,7 +14,7 @@ Ok, let's start.....we first are going to install Bitcoin Core. Follow the steps
 First do this:
 
 ```
-sudo apt-get install software-properties-common
+sudo apt-get install software-properties-common git vim
 ```
 
 Then
