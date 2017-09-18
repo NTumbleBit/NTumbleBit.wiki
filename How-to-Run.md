@@ -153,30 +153,6 @@ By default, NTumbleBit server and client auto configure on the local TOR instanc
 However, it is possible to setup Alice and Bob to use SOCKS or HTTP proxy if you have an existing infrastructure.
 This is for advanced users, use manually configured proxies only if you know what you are doing.
 
-### Configuring a TOR proxy
-
-This is the default and recommended way to maintain privacy on TumbleBit.
-By default, NTumbleBit will try to connect to Tor Control through port 9051, and try to authenticate without password, or with default cookie authentication.
-
-So out of the box, NTumbleBit is expecting you to run tor [expert bundle](https://www.torproject.org/download/download.html) (not tor browser), through
-
-```
-tor -controlport 9051 -cookieauthentication 1
-```
-or
-```
-tor -controlport 9051
-```
-
-You can customize password authentication or a custom cookie file for alice or bob, in the following way:
-
-```
-alice.proxy.type=tor
-alice.proxy.server=127.0.0.1:9051
-alice.proxy.password=mypassword
-alice.proxy.cookiefile=/path/to/my/cookie
-```
-
 ### Configuring a SOCKS proxy
 
 You can hide Bob or Alice by using TOR's SOCKS proxy.
@@ -186,29 +162,6 @@ If you are using the TOR bundle (the browser), change the port to *9150* instead
 alice.proxy.type=socks
 alice.proxy.server=127.0.0.1:9050
 ```
-
-### Configuring a HTTP proxy (ie privoxy)
-
-Here is how to make sure the messages of Alice uses Privoxy as an HTTP proxy which send the traffic through TOR.
-
-1. Download and install [privoxy](https://www.privoxy.org/)
-2. Download and install [TOR](https://www.torproject.org/)
-3. Start TOR
-4. Start Privoxy
-4. Configure privoxy to use TOR
-In the `config.txt` of Privoxy, uncomment the following line
-```
-forward-socks5t   /               127.0.0.1:9050 .
-```
-If you are using the TOR bundle (the browser), change the port to *9150* instead of 9050.
-
-Then you have to configure TumbleBit `client.config`:
-
-```
-alice.proxy.type=http
-alice.proxy.server=http://127.0.0.1:8118/
-```
-TumbleBit.CLI will ensure Alice and Bob indeed have different IP at startup.
 
 # 5. Command line interface
 
