@@ -10,4 +10,5 @@
   * [Ubuntu/Debian](How-to-install-on-Ubuntu-16.04-16.10)
   * CentOS/Red Hat
 * [FAQ](FAQ)
+  * [Random Pad in T_cashout](Random-pad-in-"real"-T_cashout)
 
